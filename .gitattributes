@@ -1,0 +1,7 @@
+# Fins de ligne normalisées (évite des différences parasites entre postes)
+* text=auto
+*.m text diff
+*.md text
+*.png binary
+*.mat binary
+*.xlsx binary

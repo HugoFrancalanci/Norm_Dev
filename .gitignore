@@ -1,0 +1,19 @@
+# Réglages propres à chaque poste (chemin des données)
+config_local.m
+
+# Résultats : dérivés des données des participants, régénérés par
+# main_TPN1_normalisation.m (ne pas versionner)
+results/
+
+# Fichiers temporaires MATLAB
+*.asv
+*.autosave
+*.m~
+*.mex*
+slprj/
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
